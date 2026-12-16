@@ -1,11 +1,17 @@
 class Solution {
+    int[]dp=new int[101];
+    int solve(int[] nums,int i,int n){
+    if(i>=nums.length)
+        return 0;
+    if(dp[i]!=-1)
+    return dp[i];
+    int steal=nums[i] + solve(nums,i+2,n);
+    int skip=solve(nums,i+1,n);
+    return dp[i]=Math.max(steal,skip);
+    }
     public int rob(int[] nums) {
-        int a = 0, b = nums[0];
-        for (int i = 1; i < nums.length; ++i) {
-            int c = Math.max(nums[i] + a, b);
-            a = b;
-            b = c;
-        }
-        return b;
+        int n=nums.length;
+        Arrays.fill(dp,-1);
+        return solve(nums,0,n);
     }
 }
