@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0128-longest-consecutive-sequence) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0213-house-robber-ii) |
 | [0238-product-of-array-except-self](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0238-product-of-array-except-self) |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0169-majority-element) |
 | [2029-stone-game-ix](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/2029-stone-game-ix) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0041-first-missing-positive) |
 | [0073-set-matrix-zeroes](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0128-longest-consecutive-sequence) |
+| [0169-majority-element](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0169-majority-element) |
 | [0424-longest-repeating-character-replacement](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0904-fruit-into-baskets) |
@@ -366,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0004-median-of-two-sorted-arrays) |
+| [0169-majority-element](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0169-majority-element) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Brainteaser
 |  |
@@ -428,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0169-majority-element) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -496,4 +501,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0278-first-bad-version) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
