@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0213-house-robber-ii) |
+| [0229-majority-element-ii](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0238-product-of-array-except-self) |
 | [0410-split-array-largest-sum](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0410-split-array-largest-sum) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0229-majority-element-ii) |
 | [2029-stone-game-ix](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/2029-stone-game-ix) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -217,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0229-majority-element-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0904-fruit-into-baskets) |
@@ -433,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0229-majority-element-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -505,4 +509,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/HimanshuRa0/Daily-Leetcode-Problems/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
